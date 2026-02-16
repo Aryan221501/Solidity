@@ -1,0 +1,53 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "fund",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"fundMe.sol": "fundMe"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"fundMe.sol": {
+			"keccak256": "0x8c597454d65c1fe187a2aba736291471b9edf99d6a7b765c02ab51c81f1b1fbf",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://80bad36cc69d20676f5b91c60e76b7679ab8fae0281b62b14ef6219edc6e9124",
+				"dweb:/ipfs/QmfEjDf1BeHqwiiiFrxdiLPryCkVcQqVExvj5HNPdLMz75"
+			]
+		}
+	},
+	"version": 1
+}

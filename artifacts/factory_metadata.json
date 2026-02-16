@@ -1,0 +1,130 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "createStorage",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "fact",
+				"outputs": [
+					{
+						"internalType": "contract simpleStorage",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "storage_index",
+						"type": "uint256"
+					}
+				],
+				"name": "sfGet",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "sfNumSum",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "storage_index",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "storage_num",
+						"type": "uint256"
+					}
+				],
+				"name": "sfStore",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"storageFactory.sol": "factory"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Storage.sol": {
+			"keccak256": "0x7c5562e0d3cc4a5076c5d3f6f892a2d11f726435ab79c8b6a8dc11bd0612e62e",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://b2e3efe0e3e124835dc9b7be668db3e298e521b3638f0cbb4445c46c807bbe2f",
+				"dweb:/ipfs/QmXuNDLVC8KCMtza9nMhPHkgxKfVCM9QorFeSauWgqZhk2"
+			]
+		},
+		"storageFactory.sol": {
+			"keccak256": "0x17ca456b5ae4af74b622231a5a35a60a48a85324642f99c794b681848fb8fbbf",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://5b71a2adadb233c7249d0d741b8cc84df09a658b5033b20c8202c2b3e6cb2c6d",
+				"dweb:/ipfs/QmUHeJMAg5deT3w3XxJxGJyaWH7ZQKBPyCz9TJVWiA5Mvy"
+			]
+		}
+	},
+	"version": 1
+}
